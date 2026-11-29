@@ -1,0 +1,11 @@
+# Old versions. They are not part of the project.
+patagonia-wardrobe-before-ste/
+Individual-Report-Patagonia-original.pptx
+
+# Temporary and system files
+~$*
+node_modules/
+.claude/settings.local.json
+Thumbs.db
+desktop.ini
+.DS_Store
