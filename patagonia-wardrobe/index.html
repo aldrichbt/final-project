@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Don’t Buy This Jacket · Consumer psychology report</title>
+<meta name="description" content="An interactive individual report on the Patagonia ad “Don’t Buy This Jacket”. It has 12 clickable pieces and interactive diagrams. The text follows the ASD-STE100 style.">
+<meta name="author" content="Aldrich">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- shared paint servers for the garment illustrations -->
+<svg class="defs" width="0" height="0" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="g-vol" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity=".24"/>
+      <stop offset=".42" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000" stop-opacity=".26"/>
+    </linearGradient>
+    <linearGradient id="g-vert" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity=".16"/>
+      <stop offset=".6" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000" stop-opacity=".22"/>
+    </linearGradient>
+    <filter id="fleece" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="1.1" numOctaves="2" seed="7"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1.6 -.62"/>
+    </filter>
+    <pattern id="plaid-red" width="30" height="30" patternUnits="userSpaceOnUse">
+      <rect width="30" height="30" fill="#b8342b"/>
+      <rect x="0" y="6" width="30" height="9" fill="#1b1a1a" opacity=".55"/>
+      <rect x="6" y="0" width="9" height="30" fill="#1b1a1a" opacity=".55"/>
+      <rect x="0" y="21" width="30" height="1.4" fill="#f4e3c2" opacity=".8"/>
+      <rect x="21" y="0" width="1.4" height="30" fill="#f4e3c2" opacity=".8"/>
+    </pattern>
+  </defs>
+</svg>
+
+<nav class="utils" aria-label="Page tools">
+  <button type="button" id="btn-report-top">Full report</button>
+  <button type="button" id="btn-style">Text style</button>
+</nav>
+
+<main id="stage" data-view="wardrobe">
+  <div class="wall"></div>
+  <div class="floor"></div>
+  <div class="baseboard"></div>
+
+  <section class="intro" id="intro">
+    <p class="eyebrow" data-r>Individual report<br>Consumer psychology</p>
+    <h1 data-r>Don’t Buy<br>This Jacket</h1>
+    <p class="sub" data-r>This report studies one Black Friday ad of Patagonia and the psychology behind it.</p>
+    <div class="cta" data-r>
+      <button type="button" class="btn primary" id="btn-start">Start the story</button>
+      <button type="button" class="btn ghost" id="btn-report">Read the full report</button>
+    </div>
+    <p class="hint" data-r>Each jacket and shirt is one part of the assignment. Point to a piece to see its name. Click a piece to open it.</p>
+    <div class="progress" data-r>
+      <p><b id="pcount">0</b> of 12 pieces opened <span id="done" hidden>· complete ✓</span></p>
+      <div class="bar"><i></i></div>
+    </div>
+    <p class="byline" data-r><span id="who" contenteditable="true" spellcheck="false" aria-label="Your name">Aldrich</span><br>Student ID <span id="sid" contenteditable="true" spellcheck="false" aria-label="Student ID">113114135</span> · <span id="course" contenteditable="true" spellcheck="false" aria-label="Course">Consumer Psychology</span></p>
+  </section>
+
+  <section class="scene" id="scene" aria-label="Wardrobe with 12 clickable pieces"></section>
+
+  <section class="panel" id="panel" aria-label="Piece detail" hidden></section>
+</main>
+
+<dialog id="dlg-style" aria-labelledby="sty-h">
+  <div class="dlg-head"><h2 id="sty-h">Text style</h2><button type="button" class="x" data-close>Close</button></div>
+  <div class="dlg-body">
+    <p class="ok"><b>Style: ASD-STE100.</b> This is Simplified Technical English, Issue 9 (January 2025). The text of this report follows the main rules of this style.</p>
+
+    <h3>Rules that I used</h3>
+    <ul>
+      <li>A sentence has a maximum of 20 words.</li>
+      <li>A paragraph has a maximum of 6 sentences and one topic.</li>
+      <li>A sentence has one idea.</li>
+      <li>The text uses the active voice and simple tenses.</li>
+      <li>One word has one meaning. The same thing has the same name each time.</li>
+      <li>A noun group has a maximum of 3 words.</li>
+      <li>The text has no semicolons and no contractions.</li>
+      <li>Figures and lists show groups and steps.</li>
+    </ul>
+
+    <h3>Terms in this report</h3>
+    <dl class="terms">
+      <div><dt>ad</dt><dd>an advertisement</dd></div>
+      <div><dt>consumer</dt><dd>a person who buys or uses products</dd></div>
+      <div><dt>customer</dt><dd>a consumer who buys from Patagonia</dd></div>
+      <div><dt>brand</dt><dd>the name and image of a company</dd></div>
+      <div><dt>concept</dt><dd>an idea from the course</dd></div>
+    </dl>
+
+    <h3>Live check of this page</h3>
+    <div id="ste-live"></div>
+
+    <h3>Limits of this check</h3>
+    <ul>
+      <li>I did not read the official specification. The ASD website blocked my request.</li>
+      <li>I used the summary on Wikipedia and a guide from a third party.</li>
+      <li>I did not compare each word with the official list of approved words.</li>
+      <li>The live check counts only the length of sentences and paragraphs.</li>
+      <li>A trained STE writer or an STE checker can find more errors.</li>
+    </ul>
+    <p class="small">ASD-STE100 is a specification of ASD. ASD did not approve this project.</p>
+  </div>
+</dialog>
+
+<dialog id="dlg-report" aria-labelledby="rep-h">
+  <div class="dlg-head"><h2 id="rep-h">Full report</h2>
+    <div class="acts"><button type="button" id="rep-print">Print or save as PDF</button><button type="button" class="x" data-close>Close</button></div>
+  </div>
+  <article class="dlg-body doc" id="rep-body"></article>
+</dialog>
+
+<noscript><p style="position:fixed;inset:0;display:grid;place-items:center;background:#fff;font:18px system-ui">This interactive report needs JavaScript.</p></noscript>
+<script src="content.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
